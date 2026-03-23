@@ -1,0 +1,5 @@
+---
+tags:
+  - Pintos
+  - Pintos/Processes
+---

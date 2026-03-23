@@ -1,0 +1,16 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.inFolder("Aktiva/Pintos")
+        - file.name != "Begrepp.base"
+    order:
+      - file.name
+      - file.backlinks
+      - file.links
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: file.links
+        direction: DESC
